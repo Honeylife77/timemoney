@@ -1,170 +1,111 @@
 <!DOCTYPE html>
 <html lang="ko">
 <head>
-    <!-- Google tag (gtag.js) -->
-    <script async src="https://www.googletagmanager.com/gtag/js?id=G-D82TDTTXN3"></script>
-    <script>
-      window.dataLayer = window.dataLayer || [];
-      function gtag(){dataLayer.push(arguments);}
-      gtag('js', new Date());
-
-      gtag('config', 'G-D82TDTTXN3');
-    </script>
-    <script type="text/javascript">
-        (function(c,l,a,r,i,t,y){
-            c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
-            t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
-            y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
-        })(window, document, "clarity", "script", "w8gr6vchga");
-    </script>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>제휴 문의 - 시간은돈(TimeMoney)</title>
-    <style>
-        body {
-            font-family: "Apple SD Gothic Neo", "Malgun Gothic", "Noto Sans KR", system-ui, sans-serif;
-            line-height: 1.6;
-            margin: 0;
-            padding: 20px;
-            background-color: #f9f9f9;
-            color: #333;
-            display: flex;
-            justify-content: center;
-            align-items: center;
-            min-height: 100vh;
-        }
-        .container {
-            max-width: 500px;
-            width: 100%;
-            background: #fff;
-            padding: 40px 30px;
-            border-radius: 24px;
-            box-shadow: 0 15px 35px rgba(0, 0, 0, 0.05);
-            position: relative;
-        }
-        .back-link {
-            display: inline-flex;
-            align-items: center;
-            text-decoration: none;
-            color: #666;
-            font-size: 14px;
-            font-weight: 700;
-            margin-bottom: 25px;
-            transition: color 0.2s;
-        }
-        .back-link:hover {
-            color: #111;
-        }
-        .back-link svg {
-            margin-right: 6px;
-        }
-        h1 {
-            text-align: center;
-            color: #111;
-            margin-bottom: 10px;
-            font-weight: 900;
-            font-size: 28px;
-        }
-        p.intro {
-            text-align: center;
-            color: #666;
-            margin-bottom: 35px;
-            font-size: 15px;
-            word-break: keep-all;
-        }
-        label {
-            display: block;
-            margin-bottom: 8px;
-            font-weight: 700;
-            font-size: 14px;
-            color: #111;
-        }
-        input[type="text"],
-        input[type="email"],
-        textarea {
-            width: 100%;
-            padding: 14px 18px;
-            margin-bottom: 20px;
-            border: 1px solid #eee;
-            border-radius: 14px;
-            box-sizing: border-box;
-            font-size: 15px;
-            transition: all 0.2s;
-            background-color: #fafafa;
-        }
-        input:focus, textarea:focus {
-            outline: none;
-            border-color: #d4af37;
-            background-color: #fff;
-            box-shadow: 0 0 0 4px rgba(212, 175, 55, 0.1);
-        }
-        textarea {
-            resize: vertical;
-            min-height: 140px;
-        }
-        button.submit-btn {
-            display: block;
-            width: 100%;
-            padding: 16px;
-            background-color: #111;
-            color: white;
-            border: none;
-            border-radius: 14px;
-            font-size: 16px;
-            font-weight: 800;
-            cursor: pointer;
-            transition: all 0.3s ease;
-            margin-top: 10px;
-        }
-        button.submit-btn:hover {
-            background-color: #333;
-            transform: translateY(-2px);
-            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
-        }
-        button.submit-btn:active {
-            transform: scale(0.98);
-        }
-        .note {
-            margin-top: 30px;
-            font-size: 12px;
-            color: #aaa;
-            text-align: center;
-            line-height: 1.8;
-        }
-        .note a {
-            color: #888;
-            text-decoration: underline;
-        }
-    </style>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>문의 — 제휴·광고·오류 신고 | 시간은돈(TimeMoney)</title>
+  <meta name="description" content="시간은돈(TimeMoney) 문의 페이지. 비즈니스 제휴·광고 게재 문의, 서비스 오류 신고, 가이드 콘텐츠 수정 요청, 개인정보 관련 요청을 폼으로 보내실 수 있습니다." />
+  <meta name="author" content="시간은돈(TimeMoney)" />
+  <link rel="canonical" href="https://timemoney-v08.pages.dev/contact.html" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="시간은돈(TimeMoney)" />
+  <meta property="og:locale" content="ko_KR" />
+  <meta property="og:title" content="문의 | 시간은돈(TimeMoney)" />
+  <meta property="og:description" content="제휴·광고 문의, 오류 신고, 콘텐츠 수정 요청을 보내는 페이지." />
+  <meta property="og:url" content="https://timemoney-v08.pages.dev/contact.html" />
+  <meta name="theme-color" content="#ffffff" />
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-D82TDTTXN3"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-D82TDTTXN3');
+  </script>
+  <!-- Microsoft Clarity -->
+  <script type="text/javascript">
+    (function(c,l,a,r,i,t,y){
+        c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+        t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+        y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+    })(window, document, "clarity", "script", "w8gr6vchga");
+  </script>
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8474406720389792"
+     crossorigin="anonymous"></script>
+  <meta name="google-adsense-account" content="ca-pub-8474406720389792">
+  <link rel="stylesheet" href="assets/guide.css" />
 </head>
 <body>
-    <div class="container">
-        <a href="index.html" class="back-link">
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
-                <path d="M19 12H5M12 19l-7-7 7-7"/>
-            </svg>
-            홈으로 돌아가기
-        </a>
-        <h1>제휴 및 광고 문의</h1>
-        <p class="intro">비즈니스 제휴, 광고 게재 또는 기타 서비스 관련 문의를 남겨주시면 신속하게 검토 후 답변드리겠습니다.</p>
-        
-        <form action="https://formspree.io/f/xdapbgqa" method="POST">
-            <label for="name">성함 또는 업체명</label>
-            <input type="text" id="name" name="name" placeholder="문의하시는 분의 성함을 입력해주세요" required>
-
-            <label for="email">이메일 주소</label>
-            <input type="email" id="email" name="_replyto" placeholder="답변을 받으실 이메일을 입력해주세요" required>
-
-            <label for="message">문의 상세 내용</label>
-            <textarea id="message" name="message" placeholder="문의하실 내용을 상세히 적어주세요 (제휴 제안, 광고 문의 등)" required></textarea>
-
-            <button type="submit" class="submit-btn">문의 내용 전송하기</button>
-        </form>
-        
-        <p class="note">
-            본 문의 폼은 보안 연결을 통해 안전하게 전달됩니다.<br>
-            전송 시 <a href="privacy.html">개인정보처리방침</a>에 동의하는 것으로 간주됩니다.
-        </p>
+  <header class="site-header">
+    <div class="inner">
+      <a class="brand" href="index.html">시간은돈<span>.</span></a>
+      <nav class="nav" aria-label="주요 메뉴">
+        <a href="index.html">시간가치 카운터</a>
+        <a href="guides.html">가이드</a>
+        <a href="about.html">소개</a>
+        <a href="faq.html">FAQ</a>
+        <a href="contact.html" aria-current="page">문의</a>
+      </nav>
     </div>
+  </header>
+
+  <main>
+    <nav class="breadcrumb" aria-label="위치">
+      <a href="index.html">홈</a><span>›</span>문의
+    </nav>
+
+    <section class="panel">
+      <div class="page-meta">
+        <span class="tag">문의</span>
+        <span>최종 수정 2026. 12. 25.</span>
+      </div>
+
+      <h1>문의하기</h1>
+      <p class="lead">비즈니스 제휴·광고 게재, 서비스 오류 신고, 가이드 콘텐츠 수정 요청, 개인정보 관련 요청을 아래 폼으로 보내 주세요. 내용을 확인한 뒤 순서대로 답변드립니다.</p>
+
+      <h2>이런 문의를 받습니다</h2>
+      <ul>
+        <li><strong>제휴·광고</strong> — 사이트 제휴 제안, 광고 게재 관련 문의</li>
+        <li><strong>오류 신고</strong> — 카운터나 화면이 작동하지 않을 때. 사용 중인 기기·브라우저와 문제가 생긴 화면을 적어 주시면 확인이 빠릅니다.</li>
+        <li><strong>콘텐츠 수정</strong> — 가이드 내용 중 틀린 부분이나 보완할 점. 근거 자료를 함께 알려 주시면 감사합니다.</li>
+        <li><strong>개인정보</strong> — 개인정보 열람·정정·삭제 요청 (<a href="privacy.html">개인정보처리방침</a> 참고)</li>
+      </ul>
+
+      <h2>문의 폼</h2>
+      <form class="contact-form" action="https://formspree.io/f/xdapbgqa" method="POST">
+        <label for="name">성함 또는 업체명</label>
+        <input type="text" id="name" name="name" placeholder="문의하시는 분의 성함을 입력해 주세요" required />
+
+        <label for="email">이메일 주소</label>
+        <input type="email" id="email" name="_replyto" placeholder="답변을 받으실 이메일을 입력해 주세요" required />
+
+        <label for="message">문의 상세 내용</label>
+        <textarea id="message" name="message" placeholder="문의하실 내용을 상세히 적어 주세요 (제휴 제안, 광고 문의, 오류 상황 등)" required></textarea>
+
+        <button type="submit">문의 내용 전송하기</button>
+      </form>
+      <p style="margin-top:16px;font-size:13px;color:#8a8a8a;">본 문의 폼은 Formspree를 통해 전달됩니다. 전송 시 <a href="privacy.html">개인정보처리방침</a>에 동의하는 것으로 간주합니다.</p>
+
+      <h2>자주 묻는 질문</h2>
+      <p>사이트 이용 방법이나 데이터 저장 방식이 궁금하다면 <a href="faq.html">자주 묻는 질문</a>을 먼저 확인해 보세요.</p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="inner">
+      <div class="footer-links">
+        <a href="index.html">홈</a>
+        <a href="guides.html">시간가치 가이드</a>
+        <a href="about.html">소개</a>
+        <a href="faq.html">자주 묻는 질문</a>
+        <a href="privacy.html">개인정보처리방침</a>
+        <a href="terms.html">이용약관</a>
+        <a href="contact.html">문의</a>
+        <a href="blog.html">시간의 지혜</a>
+      </div>
+      <p class="copyright">© 2026 TimeMoney. All rights reserved.</p>
+      <p class="desc">시간은돈(TimeMoney)은 흐르는 시간의 가치를 숫자로 보여주는 무료 시각화 도구입니다. 표시되는 금액은 실제 자산이나 수익이 아니며, 가이드의 금액은 일반적인 계산 예시로 법률·세무·투자 자문이 아닙니다.</p>
+    </div>
+  </footer>
 </body>
 </html>

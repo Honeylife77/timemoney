@@ -27,6 +27,10 @@
   <meta property="og:title" content="시간은돈(TimeMoney) - 실시간 시간 가치 카운터" />
   <meta property="og:description" content="흐르는 시간이 숫자로 변하는 순간, 시간의 소중함을 직접 느껴보세요." />
   <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="시간은돈(TimeMoney)" />
+  <meta property="og:locale" content="ko_KR" />
+  <meta property="og:url" content="https://timemoney-v08.pages.dev/" />
+  <link rel="canonical" href="https://timemoney-v08.pages.dev/" />
   <meta name="theme-color" content="#ffffff" />
   <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8474406720389792"
      crossorigin="anonymous"></script>
@@ -631,7 +635,7 @@
     }
 
     /* Disqus, 서비스 소개, FAQ, 제휴 파트너십 페이지: 항상 밝은 테마 유지 */
-    #page_about, #page_faq, #page2, #page3 {
+    #page_about, #page_faq, #page_guides, #page2, #page3 {
       background: #ffffff !important; /* 고정 흰색 배경 */
       color: #111111 !important; /* 고정 검은 글씨 */
     }
@@ -767,6 +771,47 @@
       background: var(--accent);
       transform: scale(1.3);
     }
+
+    /* 시간가치 가이드 허브 */
+    .footer-links { flex-wrap: wrap; row-gap: 8px; }
+    .hub-grid { display: grid; gap: 10px; margin-top: 18px; }
+    .hub-card {
+      display: block;
+      text-decoration: none;
+      color: #111;
+      background: #fafafa;
+      border: 1px solid #eee;
+      border-radius: 16px;
+      padding: 14px 16px;
+      transition: 0.18s ease;
+    }
+    .hub-card:hover { border-color: var(--accent); background: #fffdf5; }
+    .hub-card .hub-num {
+      display: inline-block;
+      font-size: 11px;
+      font-weight: 900;
+      color: var(--accent);
+      letter-spacing: 0.5px;
+      margin-bottom: 4px;
+    }
+    .hub-card strong { display: block; font-size: 15px; line-height: 1.5; margin-bottom: 4px; }
+    .hub-card .hub-desc { font-size: 12.5px; color: #666; line-height: 1.6; display: block; }
+    .hub-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px 14px;
+      justify-content: center;
+      margin-top: 18px;
+      padding-top: 16px;
+      border-top: 1px solid #eee;
+    }
+    .hub-links a { font-size: 13px; font-weight: 700; color: #555; text-decoration: none; }
+    .hub-links a:hover { color: #111; }
+    .how-to-list { padding-left: 20px; }
+    .how-to-list li { font-size: 14px; line-height: 1.8; color: #555; margin-bottom: 8px; }
+    @media (max-width: 390px) {
+      .topbar .mode-btn, .topbar .settings-btn { padding: 7px 9px; font-size: 11px; }
+    }
   </style>
 </head>
 
@@ -782,6 +827,7 @@
               <div class="topbar-left">
                 <button class="settings-btn" id="settingsBtn">설정</button>
               </div>
+              <a href="guides.html" class="mode-btn">가이드</a>
               <a href="blog.html" class="mode-btn">시간의 지혜</a>
               <div class="topbar-right">
                 <button class="mode-btn premium-only" id="modeToggleMain">다크모드</button>
@@ -858,6 +904,7 @@
               <div class="topbar-left">
                 <button class="settings-btn" id="settingsBtnHistory">설정</button>
               </div>
+              <a href="guides.html" class="mode-btn">가이드</a>
               <a href="blog.html" class="mode-btn">시간의 지혜</a>
               <div class="topbar-right">
                 <button class="mode-btn premium-only" id="modeToggleHistory">다크모드</button>
@@ -885,6 +932,7 @@
               <div class="topbar-left">
                 <button class="settings-btn" id="backFromSettingsBtn">← 뒤로</button>
               </div>
+              <a href="guides.html" class="mode-btn">가이드</a>
               <a href="blog.html" class="mode-btn">시간의 지혜</a>
               <div class="topbar-right">
                 <button class="mode-btn premium-only" id="modeToggleSettings">다크모드</button>
@@ -957,7 +1005,7 @@
           
           <h3>주요 기능</h3>
           <ul>
-            <li><strong>실시간 가치 카운팅:</strong> 사용자가 설정한 시급이나 가치 기준에 따라 초 단위로 쌓이는 금액을 실시간으로 확인할 수 있습니다.</li>
+            <li><strong>실시간 가치 카운팅:</strong> 시작 버튼을 누르면 1초에 1씩 숫자가 쌓이며, 경과 시간과 기간별 누적을 실시간으로 확인할 수 있습니다. 내 시급 기준 환산법은 시간가치 가이드에서 안내합니다.</li>
             <li><strong>다양한 화폐 및 단위 지원:</strong> KRW(원), USD(달러), JPY(엔), EUR(유로) 등 전 세계 주요 화폐 단위를 지원하여 전 세계 어디서든 사용 가능합니다.</li>
             <li><strong>개인 맞춤형 통계:</strong> 오늘 하루 동안 얼마나 많은 가치를 창출했는지, 이번 주와 이번 달의 누적 데이터는 어떠한지 한눈에 파악할 수 있는 통계 대시보드를 제공합니다.</li>
             <li><strong>감각적인 디자인과 테마:</strong> 사용자의 몰입을 방해하지 않는 깔끔한 인터페이스와 시력을 보호하는 다크 모드, 그리고 개인의 취향을 반영할 수 있는 커스텀 테마 기능을 제공합니다.</li>
@@ -975,7 +1023,7 @@
         <h2 class="section-title">도움말 및 FAQ</h2>
         <div class="about-content">
           <h3>Q1. 표시되는 금액은 실제 돈인가요?</h3>
-          <p>아닙니다. '시간은돈'에서 보여드리는 금액은 사용자가 설정한 가치 기준(예: 시급)에 따라 흐른 시간을 시각적으로 환산해 보여주는 시뮬레이션입니다. 실제 은행 계좌와는 아무런 관련이 없습니다.</p>
+          <p>아닙니다. '시간은돈'에서 보여드리는 금액은 흐르는 시간을 1초에 1씩 숫자로 쌓아 보여주는 시각화 수치입니다. 실제 은행 계좌나 자산과는 아무런 관련이 없습니다.</p>
 
           <h3>Q2. 데이터는 어떻게 저장되나요?</h3>
           <p>여러분의 설정값과 누적 시간 데이터는 브라우저의 '로컬 스토리지'에만 안전하게 저장됩니다. 서버로 개인 정보나 이용 데이터를 전송하지 않으므로 안심하고 사용하세요. 브라우저 쿠키나 캐시를 삭제하면 데이터가 초기화될 수 있으니 주의해 주세요.</p>
@@ -987,8 +1035,70 @@
 
           <h3>생산성을 높이는 시간 관리 팁</h3>
           <p>1. <strong>뽀모도로 기법 활용:</strong> 25분 집중하고 5분 쉬는 동안 '시간은돈' 카운터를 켜보세요. 집중 시간의 가치를 더 명확히 느낄 수 있습니다.<br>
-          2. <strong>가치 설정의 다양화:</strong> 최저 임금으로 설정해 보기도 하고, 여러분이 목표로 하는 미래의 시급으로 설정해 보며 동기를 부여해 보세요.<br>
+          2. <strong>내 시급으로 환산해 보기:</strong> 2026년 최저임금(시간급 10,320원)이나 내 시급을 기준으로 '경과 초 × (시급 ÷ 3,600)'으로 환산해 보세요. 자세한 공식은 시간가치 가이드 ①에서 안내합니다.<br>
           3. <strong>무의미한 시간 체크:</strong> 소셜 미디어를 할 때 카운터를 켜두면, 내가 얼마나 많은 잠재적 가치를 소비하고 있는지 깨닫게 됩니다.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 시간가치 가이드 허브: 핵심 사용법 + 가이드 카드 -->
+    <section class="slide" id="page_guides">
+      <div class="about-section">
+        <h2 class="section-title">시간가치 가이드</h2>
+        <div class="about-content">
+          <h3>시간은돈 핵심 사용법 3단계</h3>
+          <ol class="how-to-list">
+            <li><strong>시작하기:</strong> 메인 화면의 '시작하기'를 누르면 2초 뒤부터 1초에 1씩 숫자가 쌓입니다.</li>
+            <li><strong>내 시급으로 환산:</strong> 경과 초 × (내 시급 ÷ 3,600) = 흐른 시간의 가치. 30분이면 내 시급의 절반입니다.</li>
+            <li><strong>기록하고 돌아보기:</strong> 초기화하면 히스토리에 저장됩니다. 오늘·이번 주·이번 달 누적과 함께 시간 사용을 점검해 보세요.</li>
+          </ol>
+        </div>
+
+        <div class="hub-grid">
+          <a class="hub-card" href="guide-hourly-value.html">
+            <span class="hub-num">GUIDE 01</span>
+            <strong>시급·연봉으로 내 1시간 가치 계산하는 법</strong>
+            <span class="hub-desc">209시간·174시간 기준, 실수령 시급, 출퇴근까지 포함한 진짜 시급</span>
+          </a>
+          <a class="hub-card" href="guide-minimum-wage-2026.html">
+            <span class="hub-num">GUIDE 02</span>
+            <strong>2026년 최저임금 10,320원, 시간가치로 다시 보기</strong>
+            <span class="hub-desc">초·분 단위 환산, 주휴수당·가산수당, 실수령액, 최저임금 대비 배수</span>
+          </a>
+          <a class="hub-card" href="guide-opportunity-cost.html">
+            <span class="hub-num">GUIDE 03</span>
+            <strong>회의·통근·대기 시간의 기회비용 계산하는 법</strong>
+            <span class="hub-desc">보이지 않는 시간을 실수령 시급으로 환산하는 공식과 예시</span>
+          </a>
+          <a class="hub-card" href="guide-consumption-hours.html">
+            <span class="hub-num">GUIDE 04</span>
+            <strong>소비 전 '몇 시간치인가' 따지는 시간가격 습관</strong>
+            <span class="hub-desc">가격을 실수령 시급으로 나눠 보는 소비 판단 3가지 질문</span>
+          </a>
+          <a class="hub-card" href="guide-freelancer-rate.html">
+            <span class="hub-num">GUIDE 05</span>
+            <strong>프리랜서·부업 시간당 단가 설정 가이드</strong>
+            <span class="hub-desc">목표 실수령 소득에서 출발하는 단가 5단계와 견적 작성법</span>
+          </a>
+          <a class="hub-card" href="guide-time-investment.html">
+            <span class="hub-num">GUIDE 06</span>
+            <strong>시간가치 기반 저축·투자 사고법</strong>
+            <span class="hub-desc">외주·자동화 판단, 하루 1시간 투자, 적립식 저축을 시간으로 보기</span>
+          </a>
+          <a class="hub-card" href="guide-time-budget.html">
+            <span class="hub-num">GUIDE 07</span>
+            <strong>하루 시간 가계부 작성법과 시간은돈 카운터 활용법</strong>
+            <span class="hub-desc">30분 단위 3일 측정법, 5가지 시간 분류, 카운터 활용 실험</span>
+          </a>
+        </div>
+
+        <div class="hub-links">
+          <a href="guides.html">가이드 전체 보기 →</a>
+          <a href="about.html">소개</a>
+          <a href="faq.html">자주 묻는 질문</a>
+          <a href="privacy.html">개인정보처리방침</a>
+          <a href="terms.html">이용약관</a>
+          <a href="contact.html">문의</a>
         </div>
       </div>
     </section>
@@ -1013,7 +1123,11 @@
       <footer class="site-footer">
         <div class="footer-links">
           <a href="index.html">홈</a>
+          <a href="guides.html">시간가치 가이드</a>
+          <a href="about.html">소개</a>
+          <a href="faq.html">자주 묻는 질문</a>
           <a href="privacy.html">개인정보처리방침</a>
+          <a href="terms.html">이용약관</a>
           <a href="contact.html">제휴문의</a>
         </div>
         <p class="copyright">&copy; 2026 TimeMoney. All rights reserved.</p>
@@ -1022,13 +1136,14 @@
     </section>
   </div>
 
-  <!-- 페이지 네비게이션 도트 (5개로 수정) -->
+  <!-- 페이지 네비게이션 도트 (6개: 메인·소개·FAQ·가이드·커뮤니티·제휴/푸터) -->
   <div class="nav-dots">
     <div class="nav-dot active" data-page="0"></div>
     <div class="nav-dot" data-page="1"></div>
     <div class="nav-dot" data-page="2"></div>
     <div class="nav-dot" data-page="3"></div>
     <div class="nav-dot" data-page="4"></div>
+    <div class="nav-dot" data-page="5"></div>
   </div>
 
   <div id="noticeModal" class="modal-backdrop">
@@ -1072,20 +1187,20 @@
     const slider = document.getElementById('slider');
     const dots = document.querySelectorAll('.nav-dot');
 
+    const slides = document.querySelectorAll('#slider > .slide');
+
+    function slideTop(el) {
+      return el.getBoundingClientRect().top - slider.getBoundingClientRect().top + slider.scrollTop;
+    }
+
     function updateNavDots() {
-      const page1 = document.getElementById('page1');
-      const p1Height = page1.offsetHeight;
-      const scrollPos = slider.scrollTop;
-      const winH = window.innerHeight;
-      
+      const scrollPos = slider.scrollTop + window.innerHeight * 0.35;
       let dotIndex = 0;
-      if (scrollPos < p1Height - winH / 2) {
-        dotIndex = 0;
-      } else {
-        // p1 이후 페이지들은 winH 단위로 계산
-        dotIndex = Math.round((scrollPos - p1Height) / winH) + 1;
-      }
-      
+
+      slides.forEach((s, i) => {
+        if (slideTop(s) <= scrollPos) dotIndex = i;
+      });
+
       // 인덱스 범위 제한
       dotIndex = Math.max(0, Math.min(dotIndex, dots.length - 1));
 
@@ -1099,19 +1214,11 @@
     dots.forEach(dot => {
       dot.addEventListener('click', () => {
         const pageIdx = parseInt(dot.getAttribute('data-page'));
-        const page1 = document.getElementById('page1');
-        const p1Height = page1.offsetHeight;
-        const winH = window.innerHeight;
-        
-        let targetTop = 0;
-        if (pageIdx === 0) {
-          targetTop = 0;
-        } else {
-          targetTop = p1Height + (pageIdx - 1) * winH;
-        }
+        const target = slides[pageIdx];
+        if (!target) return;
 
         slider.scrollTo({
-          top: targetTop,
+          top: slideTop(target),
           behavior: 'smooth'
         });
       });

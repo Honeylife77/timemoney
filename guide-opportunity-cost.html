@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>회의·통근·대기 시간의 기회비용 계산하는 법 | 시간은돈</title>
+  <meta name="description" content="회의, 통근, 대기처럼 눈에 잘 보이지 않는 시간을 실수령 시급으로 환산해 월·연간 기회비용을 계산하는 공식과 예시 표, 줄이는 판단 기준을 정리했습니다." />
+  <meta name="author" content="시간은돈(TimeMoney)" />
+  <link rel="canonical" href="https://timemoney-v08.pages.dev/guide-opportunity-cost.html" />
+  <meta property="og:type" content="article" />
+  <meta property="og:site_name" content="시간은돈(TimeMoney)" />
+  <meta property="og:locale" content="ko_KR" />
+  <meta property="og:title" content="회의·통근·대기 시간의 기회비용 계산하는 법" />
+  <meta property="og:description" content="보이지 않는 시간을 실수령 시급으로 환산해 월·연간 기회비용을 구하는 공식과 예시." />
+  <meta property="og:url" content="https://timemoney-v08.pages.dev/guide-opportunity-cost.html" />
+  <meta name="theme-color" content="#ffffff" />
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-D82TDTTXN3"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-D82TDTTXN3');
+  </script>
+  <!-- Microsoft Clarity -->
+  <script type="text/javascript">
+    (function(c,l,a,r,i,t,y){
+        c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+        t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+        y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+    })(window, document, "clarity", "script", "w8gr6vchga");
+  </script>
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8474406720389792"
+     crossorigin="anonymous"></script>
+  <meta name="google-adsense-account" content="ca-pub-8474406720389792">
+  <link rel="stylesheet" href="assets/guide.css" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "회의·통근·대기 시간의 기회비용 계산하는 법",
+    "description": "회의, 통근, 대기 시간을 실수령 시급으로 환산해 월·연간 기회비용을 계산하는 공식과 예시.",
+    "inLanguage": "ko",
+    "datePublished": "2026-12-25",
+    "dateModified": "2026-12-25",
+    "author": { "@type": "Organization", "name": "시간은돈(TimeMoney)" },
+    "publisher": { "@type": "Organization", "name": "시간은돈(TimeMoney)" },
+    "mainEntityOfPage": "https://timemoney-v08.pages.dev/guide-opportunity-cost.html"
+  }
+  </script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="inner">
+      <a class="brand" href="index.html">시간은돈<span>.</span></a>
+      <nav class="nav" aria-label="주요 메뉴">
+        <a href="index.html">시간가치 카운터</a>
+        <a href="guides.html">가이드</a>
+        <a href="about.html">소개</a>
+        <a href="faq.html">FAQ</a>
+        <a href="contact.html">문의</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <nav class="breadcrumb" aria-label="위치">
+      <a href="index.html">홈</a><span>›</span><a href="guides.html">시간가치 가이드</a><span>›</span>기회비용 계산
+    </nav>
+
+    <article class="panel">
+      <div class="page-meta">
+        <span class="tag">기회비용</span>
+        <span>시간은돈 가이드 ③</span>
+        <span>최종 수정 2026. 12. 25.</span>
+        <span>읽는 시간 약 9분</span>
+      </div>
+
+      <h1>회의·통근·대기 시간의 기회비용 계산하는 법</h1>
+      <p class="lead">돈을 쓸 때는 영수증이 남지만 시간을 쓸 때는 영수증이 없습니다. 그래서 가장 비싼 지출이 오히려 영수증 없는 시간인 경우가 많습니다. 회의, 통근, 대기라는 세 가지 시간을 실수령 시급으로 환산해 '보이지 않는 지출서'를 만들어 봅니다.</p>
+
+      <div class="toc">
+        <strong>목차</strong>
+        <ol>
+          <li><a href="#s1">기회비용이란 무엇인가</a></li>
+          <li><a href="#s2">계산 공식: 시간 × 시급 (+ 직접 비용)</a></li>
+          <li><a href="#s3">회의 시간의 기회비용</a></li>
+          <li><a href="#s4">통근 시간의 기회비용</a></li>
+          <li><a href="#s5">대기 시간의 기회비용</a></li>
+          <li><a href="#s6">한눈에 보는 월·연간 환산표</a></li>
+          <li><a href="#s7">줄일 것과 남길 것: 판단 기준</a></li>
+          <li><a href="#s8">시간을 돈으로 환산할 때의 주의점과 핵심 요약</a></li>
+        </ol>
+      </div>
+
+      <h2 id="s1">1. 기회비용이란 무엇인가</h2>
+      <p>경제학에서 기회비용은 <strong>어떤 선택을 함으로써 포기하게 되는 다른 선택의 가치</strong>를 말합니다. 1시간 회의를 한다는 것은 그 1시간에 할 수 있었던 일 — 집중 업무, 보고서 작성, 운동, 가족과의 저녁 — 을 포기한다는 뜻입니다. 그 포기한 것의 가치를 화폐로 환산한 것이 시간의 기회비용입니다.</p>
+      <p>여기서 중요한 것은 "지금 이 시간에 돈을 못 벌었으니 손해"라는 발상이 아닙니다. 기회비용은 <strong>선택을 비교하는 도구</strong>입니다. "이 회의를 30분으로 줄이면 무엇을 할 수 있는가", "왕복 2시간 통근을 줄이려면 얼마를 더 지불해야 하는가"를 같은 단위(원)로 놓고 비교할 수 있게 해 줍니다.</p>
+
+      <h2 id="s2">2. 계산 공식: 시간 × 시급 (+ 직접 비용)</h2>
+      <div class="formula">
+        시간 기회비용 = 소요 시간 × <em>실수령 시급</em> &nbsp;·&nbsp; 총 기회비용 = 시간 기회비용 + 직접 비용
+      </div>
+      <p>여기서 시급은 <a href="guide-hourly-value.html">실수령 시급(세후)</a>을 쓰는 것이 체감과 맞습니다. 이 글의 모든 예시는 <strong>연봉 3,600만 원(월 실수령 약 262만 7천 원, 209시간 기준 실수령 시급 12,568원)</strong>을 기준으로 계산했습니다. 본인 시급이 다르면 같은 비율로 바꿔 계산하면 됩니다.</p>
+      <div class="callout"><strong>빠른 환산:</strong> 시급 12,568원 기준 1분은 약 209원, 10분은 약 2,094원, 30분은 6,284원, 1시간은 12,568원입니다.</div>
+
+      <h2 id="s3">3. 회의 시간의 기회비용</h2>
+      <p>회의는 한 사람의 시간만 쓰지 않습니다. 참석자 수만큼 시간이 곱해집니다. 그래서 '회의의 가격'은 참석자 각각의 시급 합계로 계산합니다.</p>
+      <div class="formula">
+        회의 비용 = 참석자 수 × 회의 시간 × 참석자 평균 시급
+      </div>
+      <div class="table-wrap">
+        <table>
+          <caption>실수령 시급 12,568원 기준 회의 비용 예시</caption>
+          <thead>
+            <tr><th>회의 형태</th><th>참석자 1인 기준</th><th>회의 전체</th></tr>
+          </thead>
+          <tbody>
+            <tr><td class="left">2명 · 30분</td><td class="num">6,284원</td><td class="num">12,568원</td></tr>
+            <tr><td class="left">5명 · 1시간</td><td class="num">12,568원</td><td class="num">62,840원</td></tr>
+            <tr><td class="left">10명 · 1시간</td><td class="num">12,568원</td><td class="num">125,680원</td></tr>
+            <tr><td class="left">10명 · 30분, 주 1회</td><td class="num">6,284원</td><td class="num">연 약 3,267,700원</td></tr>
+            <tr><td class="left">10명 · 1시간, 주 1회</td><td class="num">12,568원</td><td class="num">연 약 6,535,400원</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>10명이 매주 1시간씩 모이면 연간 520시간(10명 × 52시간)이 회의에 들어갑니다. 물론 모든 회의가 낭비는 아닙니다. 일을 정확히 맞추고 결정을 내리는 회의는 그 시간 이상의 가치를 만듭니다. 문제는 <strong>결정 없이 끝나는 회의, 정보 공유만 하는 회의, 필요 없는 사람까지 부르는 회의</strong>입니다.</p>
+      <h3>회의를 줄이는 세 가지 질문</h3>
+      <ol>
+        <li><strong>이 회의의 결과물은 무엇인가?</strong> — 결정·합의·다음 행동 중 아무것도 없다면 문서나 메신저로 대체할 수 있습니다.</li>
+        <li><strong>지금 전원이 참석해야 하는가?</strong> — 시급이 가장 높은 사람의 시간이 회의 비용에서 가장 큽니다. 공유만 필요한 사람은 기록으로 받게 하세요.</li>
+        <li><strong>30분으로 줄이면 안 되나?</strong> — 안건을 3개 이하로 정하고 시간을 30분으로 잡으면 대부분의 짧은 회의는 더 빨리 끝납니다.</li>
+      </ol>
+
+      <h2 id="s4">4. 통근 시간의 기회비용</h2>
+      <p>통근은 매일, 반복적으로, 거의 같은 시간만큼 발생하는 시간 지출입니다. 하루 1시간이면 한 달에 20시간, 연간 240시간 — 약 30일치 근무시간이 통근에 들어갑니다.</p>
+      <div class="formula">
+        연간 통근 기회비용 = (하루 왕복 통근시간) × 실수령 시급 × 출근일수
+      </div>
+      <div class="table-wrap">
+        <table>
+          <caption>실수령 시급 12,568원, 월 20일 출근(연 240일) 기준 통근 기회비용</caption>
+          <thead>
+            <tr><th>하루 왕복 통근</th><th>하루</th><th>월 (20일)</th><th>연 (240일)</th></tr>
+          </thead>
+          <tbody>
+            <tr><td class="num">30분</td><td class="num">6,284원</td><td class="num">125,680원</td><td class="num">1,508,160원</td></tr>
+            <tr><td class="num">1시간</td><td class="num">12,568원</td><td class="num">251,360원</td><td class="num">3,016,320원</td></tr>
+            <tr><td class="num">2시간</td><td class="num">25,136원</td><td class="num">502,720원</td><td class="num">6,032,640원</td></tr>
+            <tr><td class="num">3시간</td><td class="num">37,704원</td><td class="num">754,080원</td><td class="num">9,049,440원</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>왕복 2시간 통근은 연간 약 603만 원어치의 시간입니다. 이 숫자를 이직·이사 판단에 이렇게 씁니다.</p>
+      <ul>
+        <li><strong>연봉 인상이 통근 증가를 상쇄하는가?</strong> 예를 들어 연봉이 400만 원 오르지만 통근이 왕복 1시간 늘어난다면, 세후 인상분(약 320만 원)보다 통근 기회비용(연 약 301만 원)이 거의 맞먹습니다.</li>
+        <li><strong>집을 옮기는 비용과 비교하기</strong> — 월세·전세 차이가 월 25만 원 이하라면 통근 2시간을 1시간으로 줄이는 것이 기회비용상 합리적일 수 있습니다(집값 차이는 세금·이사 비용과 함께 따져야 합니다).</li>
+        <li><strong>통근 시간을 그냥 쓰지 않기</strong> — 지하철·버스에서 읽기·듣기로 하루 30분을 학습에 쓰면 연 120시간입니다. 시급으로 환산하면 150만 원어치 배움을 통근 시간에서 꺼내 쓰는 셈입니다.</li>
+      </ul>
+      <div class="callout"><strong>직접 비용도 함께:</strong> 통근에는 교통비, 자동차 유지비, 커피·간식 같은 비용이 따라붙습니다. 기회비용에 월 교통비를 더하면 통근의 실제 가격이 더 선명해집니다.</div>
+
+      <h2 id="s5">5. 대기 시간의 기회비용</h2>
+      <p>대기 시간은 가장 잘 안 보이는 시간입니다. 출근 전 줄 서기, 병원·은행 대기, 약속 시간 전 10분, 배달 기다리기, 회의 시작 전 빈 시간…. 하나하나는 작지만 반복되면 쌓입니다.</p>
+      <div class="formula">
+        연간 대기 기회비용 = (하루 대기시간) × 실수령 시급 × 연간 일수
+      </div>
+      <div class="table-wrap">
+        <table>
+          <caption>실수령 시급 12,568원 기준 대기 시간 기회비용</caption>
+          <thead>
+            <tr><th>하루 대기 시간</th><th>하루</th><th>연 250일</th><th>연 365일</th></tr>
+          </thead>
+          <tbody>
+            <tr><td class="num">10분</td><td class="num">2,094원</td><td class="num">523,500원</td><td class="num">764,200원</td></tr>
+            <tr><td class="num">20분</td><td class="num">4,189원</td><td class="num">1,047,300원</td><td class="num">1,529,100원</td></tr>
+            <tr><td class="num">30분</td><td class="num">6,284원</td><td class="num">1,571,000원</td><td class="num">2,293,700원</td></tr>
+            <tr><td class="num">1시간</td><td class="num">12,568원</td><td class="num">3,142,000원</td><td class="num">4,587,300원</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>하루 30분 대기는 연간 1,571,000원어치입니다. 흥미로운 점은 대기 시간의 성격입니다. 대기 시간은 <strong>완전히 없애기 어렵지만, 무엇을 하느냐를 바꾸기는 쉽습니다</strong>. 스마트폰으로 숏폼을 보며 흘려보내는 30분과, 미리 받아 둔 글을 읽거나 오늘 할 일을 정리하는 30분은 같은 시간이지만 남는 것이 다릅니다.</p>
+      <h3>대기 시간을 '쓸 수 있는 시간'으로 바꾸는 3가지</h3>
+      <ul>
+        <li>스마트폰 메모에 '대기 때 할 일' 목록(읽을 글, 연락할 사람, 정리할 생각)을 하나 만들어 둡니다.</li>
+        <li>오디오북·팟캐스트처럼 눈을 쓰지 않고 할 수 있는 일을 준비해 둡니다.</li>
+        <li>줄이 가능한 대기는 <strong>시간을 사는 비용</strong>과 비교합니다. 예컨대 배달비 3,000원으로 20분(4,189원어치)을 아낀다면 남는 장사입니다.</li>
+      </ul>
+
+      <h2 id="s6">6. 한눈에 보는 월·연간 환산표</h2>
+      <div class="table-wrap">
+        <table>
+          <caption>반복되는 시간을 연간으로 환산한 값 (실수령 시급 12,568원 기준)</caption>
+          <thead>
+            <tr><th>습관</th><th>빈도</th><th>연간 시간</th><th>연간 기회비용</th></tr>
+          </thead>
+          <tbody>
+            <tr><td class="left">스마트폰 1시간/일</td><td class="left">매일</td><td class="num">365시간</td><td class="num">4,587,300원</td></tr>
+            <tr><td class="left">숏폼 30분/일</td><td class="left">매일</td><td class="num">182.5시간</td><td class="num">2,293,700원</td></tr>
+            <tr><td class="left">통근 왕복 2시간</td><td class="left">주 5일</td><td class="num">480시간</td><td class="num">6,032,600원</td></tr>
+            <tr><td class="left">주간회의 1시간</td><td class="left">주 1회</td><td class="num">52시간</td><td class="num">653,500원</td></tr>
+            <tr><td class="left">야근 1시간</td><td class="left">주 2회</td><td class="num">104시간</td><td class="num">1,307,100원</td></tr>
+            <tr><td class="left">아침 준비 1시간</td><td class="left">주 5일</td><td class="num">240시간</td><td class="num">3,016,300원</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>표를 보면 '하루 30분'이 얼마나 큰 단위인지 알 수 있습니다. 하루 30분은 연 182시간, 한 달에 약 7.6일치 근무시간입니다. 그래서 큰 결심보다 작은 습관 하나를 바꾸는 편이 시간가치를 크게 올립니다.</p>
+
+      <h2 id="s7">7. 줄일 것과 남길 것: 판단 기준</h2>
+      <p>기회비용을 계산하면 모든 시간을 줄여야 할 것처럼 느껴질 수 있습니다. 하지만 진짜 목적은 <strong>줄일 시간과 남길 시간을 구분하는 것</strong>입니다.</p>
+      <div class="table-wrap">
+        <table>
+          <caption>시간 지출을 세 갈래로 나눠 보기</caption>
+          <thead>
+            <tr><th>갈래</th><th>예</th><th>처리 방향</th></tr>
+          </thead>
+          <tbody>
+            <tr><td class="left"><strong>줄일 시간</strong></td><td class="left">결정 없는 회의, 중복 보고, 무목적 스크롤, 불필요한 대기</td><td class="left">줄이거나 없앤다</td></tr>
+            <tr><td class="left"><strong>바꿀 시간</strong></td><td class="left">통근, 대기, 아침 준비, 반복 업무</td><td class="left">자동화·습관화하거나 다른 일을 얹는다</td></tr>
+            <tr><td class="left"><strong>남길 시간</strong></td><td class="left">수면, 운동, 식사, 가족·친구와의 시간, 몰입 업무, 회복</td><td class="left">가치를 계산하지 않고 지킨다</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="warn"><strong>주의:</strong> 수면·휴식·관계의 시간은 기회비용으로 따지면 "낭비"처럼 보일 수 있지만, 사실은 다음 날의 집중력과 판단력을 만드는 <strong>투자</strong>입니다. 이 글의 계산은 줄일 시간을 찾기 위한 것이지, 쉬는 시간을 죄책감으로 바꾸기 위한 것이 아닙니다.</div>
+
+      <h2 id="s7b">8. 시간은돈 카운터와 함께 쓰기</h2>
+      <p>시간은돈 카운터는 시작하면 1초에 1씩 숫자가 쌓입니다. 이 숫자는 흐른 시간을 금액처럼 보여주는 시각화일 뿐이므로, 내 시급 기준의 기회비용과 비교하려면 <strong>경과 초 × (시급 ÷ 3600)</strong>으로 환산합니다. 예를 들어 시급 12,568원 기준 1초는 약 3.49원, 30분(1,800초)은 약 6,284원입니다.</p>
+      <p>회의나 통근, 스마트폰 사용 중에 카운터를 켜 두면 "지금 흐르는 시간이 얼마짜리인지"를 눈으로 보게 됩니다. 숫자가 빨리 올라가는 게 느껴질 때가 바로 시간 지출을 바꿀 지점입니다.</p>
+
+      <div class="summary-box">
+        <strong class="title">핵심 요약</strong>
+        <ul>
+          <li>시간 기회비용 = <strong>소요 시간 × 실수령 시급</strong>(+ 직접 비용). 회의는 참석자 수만큼 곱합니다.</li>
+          <li>실수령 시급 12,568원 기준: 30분 6,284원, 1시간 12,568원, 10명 회의 1시간 125,680원.</li>
+          <li>통근 왕복 2시간은 연 480시간, 약 603만 원어치. 이직·이사 판단의 기준이 됩니다.</li>
+          <li>하루 30분 대기·스크롤은 연 182시간, 약 229만 원어치입니다.</li>
+          <li>줄일 시간, 바꿀 시간, 남길 시간을 구분하는 것이 계산의 목적입니다.</li>
+        </ul>
+      </div>
+
+      <h2>함께 읽으면 좋은 가이드</h2>
+      <div class="related">
+        <a href="guide-hourly-value.html"><small>가이드 ①</small>시급·연봉으로 내 1시간 가치 계산하는 법</a>
+        <a href="guide-consumption-hours.html"><small>가이드 ④</small>소비 전 '몇 시간치인가' 따지는 습관</a>
+        <a href="guide-time-budget.html"><small>가이드 ⑦</small>하루 시간 가계부 작성법과 시간은돈 활용법</a>
+      </div>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <div class="inner">
+      <div class="footer-links">
+        <a href="index.html">홈</a>
+        <a href="guides.html">시간가치 가이드</a>
+        <a href="about.html">소개</a>
+        <a href="faq.html">자주 묻는 질문</a>
+        <a href="privacy.html">개인정보처리방침</a>
+        <a href="terms.html">이용약관</a>
+        <a href="contact.html">문의</a>
+        <a href="blog.html">시간의 지혜</a>
+      </div>
+      <p class="copyright">© 2026 TimeMoney. All rights reserved.</p>
+      <p class="desc">시간은돈(TimeMoney)은 흐르는 시간의 가치를 숫자로 보여주는 무료 시각화 도구입니다. 표시되는 금액은 실제 자산이나 수익이 아니며, 가이드의 금액은 일반적인 계산 예시로 법률·세무·투자 자문이 아닙니다.</p>
+    </div>
+  </footer>
+</body>
+</html>
